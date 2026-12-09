@@ -1,0 +1,17 @@
+# Program: Even and Odd Number Checker
+# Description: Iterates through a list of 15 numbers and prints whether each is even or odd.
+
+# Variable 'numbers': A list storing 15 integer values to be evaluated
+numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+
+# Loop through each item in the 'numbers' list
+# Variable 'number': Represents the current integer being checked in each iteration
+for number in numbers:
+    
+    # Use the modulo operator (%) to check if the remainder when divided by 2 is 0
+    if (number % 2 == 0):
+        # Convert 'number' to a string using str() to concatenate it with text
+        print(str(number) + " is even")
+    else:
+        # If the remainder is not 0, the number is odd
+        print(str(number) + " is odd")
